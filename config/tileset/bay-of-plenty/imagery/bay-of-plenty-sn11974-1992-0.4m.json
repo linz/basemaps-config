@@ -1,0 +1,24 @@
+{
+  "type": "raster",
+  "id": "ts_bay-of-plenty-sn11974-1992-0.4m",
+  "name": "bay-of-plenty-sn11974-1992-0.4m",
+  "title": "Bay of Plenty 0.4m SN11974 (1992)",
+  "background": {
+    "r": 0,
+    "g": 0,
+    "b": 0,
+    "alpha": 0
+  },
+  "category": "Scanned Aerial Imagery",
+  "layers": [
+    {
+      "2193": "s3://linz-basemaps/2193/bay-of-plenty_sn11974_1992_0.4m/01M8SX1TF8K5Z3F5TQ9P3Y3HAP/",
+      "3857": "s3://linz-basemaps/3857/bay-of-plenty_sn11974_1992_0.4m/01M8SX1TFBKGPV2P1X1C6NA88Y/",
+      "name": "bay-of-plenty-sn11974-1992-0.4m",
+      "title": "Bay of Plenty 0.4m SN11974 (1992)",
+      "category": "Scanned Aerial Imagery",
+      "minZoom": 0,
+      "maxZoom": 32
+    }
+  ]
+}
