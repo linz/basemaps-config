@@ -807,6 +807,24 @@
       "maxZoom": 32
     },
     {
+      "2193": "s3://linz-basemaps/2193/bay-of-plenty_sn12376a_1996_0.15m/01M8SX1TFEYGGNF2X2RF0BFE61/",
+      "3857": "s3://linz-basemaps/3857/bay-of-plenty_sn12376a_1996_0.15m/01M8SX1TF85Z3NEBN1T6XPFYBR/",
+      "name": "bay-of-plenty-sn12376a-1996-0.15m",
+      "title": "Bay of Plenty 0.15m SN12376A (1996)",
+      "category": "Scanned Aerial Imagery",
+      "minZoom": 0,
+      "maxZoom": 32
+    },
+    {
+      "2193": "s3://linz-basemaps/2193/bay-of-plenty_sn12376b_1996_0.15m/01M8SX1TFKFG8TXDWVNWJYAWV8/",
+      "3857": "s3://linz-basemaps/3857/bay-of-plenty_sn12376b_1996_0.15m/01M8SX1TF6MEG6QPCPAFPZFEJP/",
+      "name": "bay-of-plenty-sn12376b-1996-0.15m",
+      "title": "Bay of Plenty 0.15m SN12376B (1996)",
+      "category": "Scanned Aerial Imagery",
+      "minZoom": 0,
+      "maxZoom": 32
+    },
+    {
       "2193": "s3://linz-basemaps/2193/otago_sn9457_1995-1997_0.75m/01H8JKCGK804B44VG2SNWV7R41/",
       "3857": "s3://linz-basemaps/3857/otago_sn9457_1995-1997_0.75m/01H8JKCGMP78WB22YWGAFA3SF7/",
       "name": "otago-sn9457-1995-1997-0.75m",
@@ -973,6 +991,15 @@
       "3857": "s3://linz-basemaps/3857/manawatu-whanganui_sn11934_1992_0.78m/01M5JY31JY7TKDZATJMS3Q8RNV/",
       "name": "manawatu-whanganui-sn11934-1992-0.78m",
       "title": "Manawatū-Whanganui 0.78m SN11934 (1992)",
+      "category": "Scanned Aerial Imagery",
+      "minZoom": 0,
+      "maxZoom": 32
+    },
+    {
+      "2193": "s3://linz-basemaps/2193/bay-of-plenty_sn11974_1992_0.4m/01M8SX1TF8K5Z3F5TQ9P3Y3HAP/",
+      "3857": "s3://linz-basemaps/3857/bay-of-plenty_sn11974_1992_0.4m/01M8SX1TFBKGPV2P1X1C6NA88Y/",
+      "name": "bay-of-plenty-sn11974-1992-0.4m",
+      "title": "Bay of Plenty 0.4m SN11974 (1992)",
       "category": "Scanned Aerial Imagery",
       "minZoom": 0,
       "maxZoom": 32
