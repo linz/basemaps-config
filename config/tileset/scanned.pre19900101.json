@@ -1606,6 +1606,15 @@
       "category": "Scanned Aerial Imagery",
       "minZoom": 0,
       "maxZoom": 32
+    },
+    {
+      "2193": "s3://linz-basemaps/2193/bay-of-plenty_sn11613_1989_0.625m/01M8SX1TF9AT80WGAMMMWTR6QV/",
+      "3857": "s3://linz-basemaps/3857/bay-of-plenty_sn11613_1989_0.625m/01M8SX1TF9R586YY3QP3XBYTQ8/",
+      "name": "bay-of-plenty-sn11613-1989-0.625m",
+      "title": "Bay of Plenty 0.625m SN11613 (1989)",
+      "category": "Scanned Aerial Imagery",
+      "minZoom": 0,
+      "maxZoom": 32
     }
   ]
 }
