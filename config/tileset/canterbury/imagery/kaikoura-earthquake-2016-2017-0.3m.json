@@ -1,0 +1,24 @@
+{
+  "type": "raster",
+  "id": "ts_kaikoura-earthquake-2016-2017-0.3m",
+  "name": "kaikoura-earthquake-2016-2017-0.3m",
+  "title": "Kaikōura Earthquake 0.3m Rural Aerial Photos (2016-2017)",
+  "background": {
+    "r": 0,
+    "g": 0,
+    "b": 0,
+    "alpha": 0
+  },
+  "category": "Event",
+  "layers": [
+    {
+      "2193": "s3://linz-basemaps/2193/kaikoura-earthquake_2016-2017_0.3m/01M8Z91021D7VMKXCT7K5JZN3P/",
+      "3857": "s3://linz-basemaps/3857/kaikoura-earthquake_2016-2017_0.3m/01M8Z9126SVZ4WN8Z43909FRTM/",
+      "name": "kaikoura-earthquake-2016-2017-0.3m",
+      "title": "Kaikōura Earthquake 0.3m Rural Aerial Photos (2016-2017)",
+      "category": "Event",
+      "minZoom": 0,
+      "maxZoom": 32
+    }
+  ]
+}
