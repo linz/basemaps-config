@@ -2,9 +2,7 @@
   "type": "raster",
   "id": "ts_waikato-2017-2019-0.3m",
   "name": "waikato-2017-2019-0.3m",
-  "aliases": [
-    "waikato-rural-2017-2019-0.3m"
-  ],
+  "aliases": ["waikato-rural-2017-2019-0.3m", "waikato-2016-2019-0.3m"],
   "title": "Waikato 0.3m Rural Aerial Photos (2016-2019)",
   "background": {
     "r": 0,
