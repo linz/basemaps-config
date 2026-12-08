@@ -2,9 +2,7 @@
   "type": "raster",
   "id": "ts_kaikoura-post-earthquake-2016-2017-0.3m",
   "name": "kaikoura-post-earthquake-2016-2017-0.3m",
-  "aliases": [
-    "kaikoura-post-earthquake-rural-2016-2017-0.3m"
-  ],
+  "aliases": ["kaikoura-post-earthquake-rural-2016-2017-0.3m", "kaikoura-earthquake-2016-2017-0.3m"],
   "title": "Kaikōura Earthquake 0.3m Rural Aerial Photos (2016-2017)",
   "background": {
     "r": 0,

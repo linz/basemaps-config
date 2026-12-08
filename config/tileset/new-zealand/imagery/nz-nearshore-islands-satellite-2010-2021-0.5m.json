@@ -1,0 +1,25 @@
+{
+  "type": "raster",
+  "id": "ts_nz-nearshore-islands-satellite-2010-2021-0.5m",
+  "name": "nz-nearshore-islands-satellite-2010-2021-0.5m",
+  "aliases": ["nearshore-islands-2010-2021-0.5m"],
+  "title": "New Zealand Nearshore Islands 0.5m Satellite Imagery (2010-2021)",
+  "background": {
+    "r": 0,
+    "g": 0,
+    "b": 0,
+    "alpha": 0
+  },
+  "category": "Satellite Imagery",
+  "layers": [
+    {
+      "2193": "s3://linz-basemaps/2193/nz-nearshore-islands_satellite_2010-2021_0-5m_RGB/01G00XY0TVJJ4QVJ7988TCKGWS/",
+      "3857": "s3://linz-basemaps/3857/nz-nearshore-islands_satellite_2010-2021_0-5m_RGB/01G00XYQ8YKAZC7P5QJ4BPCX22/",
+      "name": "nz-nearshore-islands-satellite-2010-2021-0.5m",
+      "title": "New Zealand Nearshore Islands 0.5m Satellite Imagery (2010-2021)",
+      "category": "Satellite Imagery",
+      "minZoom": 0,
+      "maxZoom": 32
+    }
+  ]
+}
