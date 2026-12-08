@@ -2,7 +2,7 @@
   "type": "raster",
   "id": "ts_hicks-bay-2026-0.06m",
   "name": "hicks-bay-2026-0.06m",
-  "title": "Hicks Bay 0.06m Aerial Photos (2026)",
+  "title": "Hicks Bay Severe Weather 0.06m Aerial Photos (30 January 2026)",
   "background": {
     "r": 0,
     "g": 0,
@@ -15,7 +15,7 @@
       "2193": "s3://linz-basemaps/2193/hicks-bay_2026_0.06m/01KP263AJ340AJBFQA2X0HD5G8/",
       "3857": "s3://linz-basemaps/3857/hicks-bay_2026_0.06m/01KP263AJ3PWBTEJDZYV3T0FDD/",
       "name": "hicks-bay-2026-0.06m",
-      "title": "Hicks Bay 0.06m Aerial Photos (2026)",
+      "title": "Hicks Bay Severe Weather 0.06m Aerial Photos (30 January 2026)",
       "category": "Event",
       "minZoom": 0,
       "maxZoom": 32
