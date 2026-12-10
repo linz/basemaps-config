@@ -12,8 +12,8 @@
   "category": "Rural Aerial Photos",
   "layers": [
     {
-      "2193": "s3://linz-basemaps/2193/manawatu-whanganui_2025-2026_0.2m/01M8AT7PTKV4R0NB73T0X65862/",
-      "3857": "s3://linz-basemaps/3857/manawatu-whanganui_2025-2026_0.2m/01M8AT7PT70YKRTR8B2PYZM42Z/",
+      "2193": "s3://linz-basemaps/2193/manawatu-whanganui_2025-2026_0.2m/01M9GY5NZW0FYMKJ9W2DWM6J8H/",
+      "3857": "s3://linz-basemaps/3857/manawatu-whanganui_2025-2026_0.2m/01M9GY5NZQE93N0S39E5M2E62X/",
       "name": "manawatu-whanganui-2025-2026-0.2m",
       "title": "Manawatū-Whanganui 0.2m Rural Aerial Photos (2025-2026) - Draft",
       "category": "Rural Aerial Photos",
