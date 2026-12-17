@@ -1,0 +1,24 @@
+{
+  "type": "raster",
+  "id": "ts_new-zealand-2017-2018-10m",
+  "name": "new-zealand-2017-2018-10m",
+  "title": "New Zealand 10m Satellite Imagery (2017-2018)",
+  "background": {
+    "r": 0,
+    "g": 0,
+    "b": 0,
+    "alpha": 0
+  },
+  "category": "Satellite Imagery",
+  "layers": [
+    {
+      "2193": "s3://linz-basemaps/2193/new-zealand_2017-2018_10m/01MA0G17BY685ZFN6KGFATARJ4/",
+      "3857": "s3://linz-basemaps/3857/new-zealand_2017-2018_10m/01MA0G17C1FCQJD33MXR9TTJMQ/",
+      "name": "new-zealand-2017-2018-10m",
+      "title": "New Zealand 10m Satellite Imagery (2017-2018)",
+      "category": "Satellite Imagery",
+      "minZoom": 0,
+      "maxZoom": 32
+    }
+  ]
+}
