@@ -6,8 +6,8 @@
   "format": "pbf",
   "layers": [
     {
-      "2193": "s3://linz-basemaps/vector/2193/topographic/01M8S98EP55GPBE88M11FK79MS/topographic-v2.tar.co",
-      "3857": "s3://linz-basemaps/vector/3857/topographic/01M8S9D5BF2CCE27078591BR1S/topographic-v2.tar.co",
+      "2193": "s3://linz-basemaps/vector/2193/topographic/01MAFBXK74QGR2E56GW1C04D23/topographic-v2.tar.co",
+      "3857": "s3://linz-basemaps/vector/3857/topographic/01MAFC0ACWW9D8WQVM3111D5XX/topographic-v2.tar.co",
       "name": "topographic-v2",
       "title": "Topographic V2"
     }
