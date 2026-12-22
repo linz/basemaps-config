@@ -6,7 +6,7 @@
   "format": "pbf",
   "layers": [
     {
-      "3857": "s3://linz-basemaps/vector/3857/topographic/01M9XAEEX8ETSA1M2DTKSNG5TF/topographic.tar.co",
+      "3857": "s3://linz-basemaps/vector/3857/topographic/01MAFB7Q265B94P4KATCHTR2CC/topographic.tar.co",
       "name": "topographic",
       "title": "Topographic"
     }
